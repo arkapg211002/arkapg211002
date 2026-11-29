@@ -20,8 +20,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Audible removes download option for purchased audiobooks</div>
-                                <div class="date">28 Nov 2026</div>
+                                <div class="title">Attention Kmart shoppers – music played over the store PA</div>
+                                <div class="date">29 Nov 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -29,8 +29,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Claude Code sabotage: preliminary benchmarking</div>
-                                <div class="date">28 Nov 2026</div>
+                                <div class="title">Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]</div>
+                                <div class="date">29 Nov 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -38,8 +38,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Physics Breakthrough Simulator</div>
-                                <div class="date">28 Nov 2026</div>
+                                <div class="title">Optimizing Rustc's next trait solver</div>
+                                <div class="date">25 Nov 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -47,7 +47,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</div>
+                                <div class="title">PocketBase has moved off GitHub</div>
                                 <div class="date">28 Nov 2026</div>
                             </div>
                         </div>
