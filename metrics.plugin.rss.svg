@@ -38,7 +38,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Goodbye Electron: Native desktop and web on Rune</div>
+                                <div class="title">Gmail "Send as" for third-party accounts is staying</div>
                                 <div class="date">17 Dec 2026</div>
                             </div>
                         </div>
@@ -47,7 +47,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Claude Conjectures</div>
+                                <div class="title">Keycloak authentication bypass/account takeover vulnerability</div>
                                 <div class="date">17 Dec 2026</div>
                             </div>
                         </div>
